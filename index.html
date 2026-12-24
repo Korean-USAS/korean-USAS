@@ -30,7 +30,7 @@ h1,h2,h3{color:var(--navy);letter-spacing:-.03em}
 @media (max-width:760px){.lang .in>*{max-width:none!important}.pin{font-size:12px}.pin.big{font-size:14px;line-height:22px}.num{overflow-wrap:anywhere}html{scroll-snap-type:y proximity}.in{padding-top:96px}.about .in,.lang .in{justify-content:flex-start}.about .in>*,.lang .in>*{max-width:none}.about .in{position:relative;padding-bottom:160px}.fact div{grid-template-columns:104px minmax(0,1fr);font-size:clamp(14px,4.1vw,16px)}.goals,.links,.years4{grid-template-columns:1fr}.goals li{padding:18px 20px}.goals h3{margin:4px 0}.goals .n b{font-size:28px}.goals p{font-size:16px}.team .in{padding-left:var(--pad)}.people>div{grid-template-columns:1fr;gap:4px}.people dd{grid-template-columns:1fr;font-size:18px}.years4 section+section{border-left:0;border-top:1px solid var(--line);margin-top:18px;padding-top:18px}.years4 section:last-child ol{columns:1}.panel{padding:20px 20px 10px}.pin span{font-size:12px}.logo b{font-size:clamp(17px,5.4vw,24px)}.logo small{font-size:15px;padding-top:4px}.org img{height:32px}.card{padding:16px 20px}}
 .flat .in{position:static!important;opacity:1!important;visibility:visible!important}
 .copy.lines{text-align:left;letter-spacing:-.02em;word-spacing:-.02em}.copy.lines span{display:block;text-wrap:balance}
-.dn b{font-weight:700;background:#0a1e3b;color:#fff;border-radius:8px;padding:.33em 1.04em .41em}.dark .dn b{background:#fff;color:#0a1e3b}
+.dn b{font-weight:700;background:#0a1e3b;color:#fff;border-radius:8px;padding:.4em 1.04em .34em}.dark .dn b{background:#fff;color:#0a1e3b}
 .pin.big{border-left-width:3px}.pin.big.r{border-left:0}.pin.big.r::after{width:3px}.pin.big>span{background:var(--c);color:#fff;line-height:1.7;padding:0 1.4em 0 .6em;clip-path:polygon(0 0,100% 0,calc(100% - .75em) 50%,100% 100%,0 100%)}.pin.big.r>span{border:0;padding:0 .6em 0 1.4em;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,.75em 50%)}
 .pin.down{display:flex;align-items:flex-end}
 .what{font-size:clamp(16px,.8vw,21px)}.what summary i{margin-right:.6em}.what summary{display:inline-flex;align-items:center;white-space:pre-wrap;font-weight:700;color:var(--blue);cursor:pointer;list-style:none}.what summary::-webkit-details-marker{display:none}.what summary i{flex:none;width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;font-style:normal;background:var(--blue);color:#fff}.dark .what summary i{color:#0a1e3b}.what summary:hover{text-decoration:underline;text-underline-offset:.25em}.what p{text-align:justify;margin-top:.7em;padding:.8em 1.1em;border:1px solid var(--line);border-radius:10px;letter-spacing:-.02em;line-height:1.7}
@@ -51,7 +51,7 @@ dialog:focus-visible{outline:0}dialog{background:#0a1e3b!important;overflow:auto
 .years li{padding-top:34px}.years li>div{flex:1;margin-top:.7em;min-height:12em;display:flex;flex-direction:column}.years li::before{content:"";position:absolute;top:10px;left:22px;right:calc(var(--gap)*-1);height:3px;background:var(--blue)}.years li:last-child::before{display:none}.years li::after{content:"";box-sizing:border-box;position:absolute;top:0;left:0;width:23px;height:23px;border:2px solid var(--blue);border-radius:50%;background:radial-gradient(var(--blue) 0 4.5px,transparent 5px)}
 .years li:has(+.plan)::before,.years .plan::before{background:var(--line)}.years .plan::after{border:2px dashed var(--text2);background:radial-gradient(var(--text2) 0 4.5px,transparent 5px)}.years .plan .date{color:var(--text2)}
 .years .cam{display:inline-flex;align-items:center;gap:.4em;margin-top:auto;align-self:flex-start;min-height:36px;padding:0 1em 0 .8em;border:1px solid var(--blue);border-radius:18px;color:var(--blue);font-weight:700}.years .cam:hover{background:#0058a6;color:#fff}.dark .years .cam:hover{background:#8dc21f;color:#0a1e3b}
-.pop{position:fixed;inset:0;margin:0;padding:0;border:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(10,30,59,.93);color:#fff;font-size:clamp(17px,.85vw,22px)}.dark .pop{background:rgba(4,13,28,.95)}.pop::backdrop{background:none}.pop:popover-open{display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3svh,36px)}
+.pop{position:fixed;inset:0;margin:0;padding:0;border:0;width:100%;height:100dvh;max-width:none;max-height:none;background:rgba(10,30,59,.93);color:#fff;font-size:clamp(17px,.85vw,22px)}.dark .pop{background:rgba(4,13,28,.95)}.pop::backdrop{background:none}.pop:popover-open{display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3svh,36px)}
 .pop .row{flex:none;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none}.pop figure{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center}.pop .row :is(img,.ph){display:grid;place-items:center;width:auto;height:78svh;max-width:92vw;object-fit:contain;border-radius:10px}.pop .row .ph{aspect-ratio:3/2;background:#17335c;color:#b9d3ee}@media(max-aspect-ratio:1/1){.pop .row :is(img,.ph){width:92vw;height:auto;max-height:78svh}}
 .pop>p{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:.2em .9em;margin:0;padding:0 5vw;color:#fff}.pop>p b{font-size:1.2em;color:#fff}.pop>p .date{color:#b9d3ee;font-weight:700}.dark .pop>p .date{color:#a5d63f}
 .shot,.scan{position:relative}.pop .px{position:absolute;right:14px;top:14px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(6,20,41,.55);color:#fff}.pop .px:hover{background:rgba(6,20,41,.85)}.scan .px{background:#d3dfeb!important;color:#0a1e3b!important}.scan .px:hover{background:#bccde0!important}.dark .scan .px{background:#17335c!important;color:#fff!important}.dark .scan .px:hover{background:#24487c!important}.scan h3{padding:0 48px}.pop .px svg{width:22px;height:22px}
@@ -69,17 +69,19 @@ dialog:focus-visible{outline:0}dialog{background:#0a1e3b!important;overflow:auto
 /* 한국어 모니터 말뭉치: 캡처와 같은 비율의 판. 글자는 판 너비에 비례 */
 .strip.assets li>.view:has(.mon){container-type:inline-size;display:block}
 .mon{display:grid;grid-template:1fr 1fr/30% 1fr;aspect-ratio:1440/860;font-size:max(11px,1.75cqw);line-height:1.4;color:var(--text)}.mon :is(h4,p,dl,dd){margin:0}.mon u,.mon s,.mon i{text-decoration:none;font-style:normal}
-.mon .sum{grid-row:1/3;background:#0a1e3b;color:#fff;padding:2em 1.7em;display:flex;flex-direction:column;justify-content:center}.mon dt{color:#c3d3e6}.mon dd{font-size:1.85em;font-weight:800;color:#a5d63f;line-height:1.3;white-space:nowrap}.mon dd+dt{margin-top:1.5em}
+.mon .sum{grid-row:1/3;background:#0a1e3b;color:#fff;padding:2em 1.7em;display:flex;flex-direction:column;justify-content:center}.mon dt{color:#c3d3e6}.mon dd{font-size:1.85em;font-weight:800;color:#a5d63f;line-height:1.3;white-space:nowrap}.mon dd+dt{margin-top:1.5em}html[lang=en] .mon dd{font-size:1.5em}@media (min-width:761px){@container (max-width:640px){.mon{grid-template-columns:36% 1fr}.mon .sum{padding:1em 1.2em}.mon dd,html[lang=en] .mon dd{font-size:16px;white-space:normal}}}
 .mon svg{display:block;width:100%;height:100%;font-family:inherit}.mon svg+svg{border-top:1px solid var(--line)}.mon .t{fill:var(--text)}.mon .m{fill:var(--text2)}.mon .h{fill:var(--blue)}.mon .g{stroke:var(--line)}.mon .bl{fill:#0058a6}.dark .mon .bl{fill:#4c9be0}.mon .gn{fill:#8dc21f}
 @media (max-width:760px){.mon{display:block;aspect-ratio:auto;font-size:13px}.mon .sum{display:block;padding:1.3em}.mon dd+dt{margin-top:.6em}.mon svg{height:auto}.mon svg text{font-size:30px}}
 @media (min-width:761px) and (max-width:1900px){.strip.assets li>.ack{font-size:.9em}}
 /* 표지의 의미 주석 예시: 알약 단추와 창. .pz의 높이가 0이라 단추가 제목의 자리를 밀지 않음 */
 .pz{height:0}@media (max-width:760px){.pz{height:auto}}
 .pill{display:inline-flex;align-items:center;gap:.5em;margin-top:clamp(12px,2svh,24px);padding:.45em 1.2em;border:0;border-radius:99px;background:#0058a6;color:#fff;font:inherit;font-weight:700;font-size:clamp(16px,1vw,24px);line-height:1.3;cursor:pointer;position:relative;z-index:2}.pill:hover{background:#004580}.pill svg{width:1.1em;height:1.1em;fill:currentColor}.dark .pill{background:#8dc21f;color:#0a1e3b}.dark .pill:hover{background:#a5d63f}
-.scan{align-self:center;width:min(94vw,1500px);padding:clamp(16px,1.6vw,32px);border-radius:12px;background:#e8eef4;color:#0a1e3b}.dark .scan{background:#0a1e3b;color:#fff;border:1px solid #3a5580}.scan h3{margin:0 0 .5em;font-size:1.5em;font-weight:800;color:#0058a6}.dark .scan h3{color:#fff}.scan .wide{overflow-x:auto}.scan .cv{min-width:900px;height:clamp(410px,60svh,600px)}.scan canvas{display:block;width:100%;height:100%}
+.scan{align-self:center;box-sizing:border-box;width:min(94%,1500px);padding:clamp(16px,1.6vw,32px);border-radius:12px;background:#e8eef4;color:#0a1e3b}.dark .scan{background:#0a1e3b;color:#fff;border:1px solid #3a5580}.scan h3{margin:0 0 .5em;font-size:1.5em;font-weight:800;color:#0058a6}.dark .scan h3{color:#fff}.scan .wide{overflow-x:auto}.scan .cv{min-width:900px;height:clamp(410px,60svh,600px)}.scan canvas{display:block;width:100%;height:100%}
 /* 메뉴: 장 제목과 같은 연두 막대 불릿, 구분선, 현재 장 표시 */
 dialog nav li+li{border-top:1px solid #2b466f}dialog nav li a{display:flex;align-items:center;gap:.7em;padding:.75em .8em;border-radius:6px}dialog nav li a::before{content:"";flex:none;width:.2em;height:.95em;background:#4a6a96;transition:background .2s}dialog nav li a:is(:hover,[aria-current])::before{background:#8dc21f}dialog nav li a[aria-current]{background:#17335c}dialog li a[aria-current]::after{display:none}
 .turnable{cursor:grab}.turning,.turning *{cursor:grabbing!important;user-select:none;-webkit-user-select:none}
+.mail{display:inline-grid;place-items:center;vertical-align:middle;margin:-.5em -.1em -.4em .05em;padding:.4em;color:var(--blue)}.mail svg{display:block;width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}.mail:hover{color:var(--navy)}
+.what summary i svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 :root{--navy:#0a1e3b;--blue:#0058a6;--text:#212529;--text2:#6e7681;--line:#c9d4e0;--bg:#e8eef4;--band:92px}
 .goals li,.panel,.card,.sheet,dialog{background:#f5f8fb}.pin span,.flag span{background:rgba(245,248,251,.92)}.flag i{background:#f5f8fb}
 .top{left:0;right:0;top:0;height:var(--band);padding:0 clamp(16px,1.6vw,30px);background:#0a1e3b}
@@ -115,17 +117,36 @@ h1{font-size:clamp(32px,2.67vw,72px)}.sc h2.t,.about h2,.goals .n b{font-size:cl
 .dark .pin{color:#fff}.dark :is(.pin,.flag) span{background:rgba(10,30,59,.86)}.dark .pin.t{--c:#8ccaff}.dark .pin.l{--c:#ffc14d}.dark .pin.big{--c:#8dc21f}.dark .pin.big>span{background:var(--c);color:#0a1e3b}.dark .flag{color:#fff;border-color:#8dc21f}
 .dark .kinds .t0{--c:#8ccaff}.dark .kinds .l0{--c:#ffc14d}.dark :is(.dn,.flag i){background:#8dc21f;color:#0a1e3b}.dark .dn svg{fill:#8ccaff}.dark .bar div{background:#3a5580}.dark .bar button:hover{background:#1b3f6e}
 @media (max-width:760px){.top{gap:4px;padding:0 10px}.theme{padding:3px}.theme button{width:34px;height:40px;border-radius:20px}.theme svg{width:19px}.top .logo{padding-left:4px}.logo::before{display:none}.top .logo b{white-space:normal;display:block;text-wrap:balance}.top .logo{font-size:15px;line-height:1.15;flex:1;min-width:0}.tongue button{width:auto!important}.tongue button[aria-pressed=true]{display:none}}
-.tongue{align-items:center}.top{flex-direction:row}.top .logo{order:0}.gh{order:1}.top .theme{order:2}.top .tongue{order:3}.top .burger{order:4}html[lang=en] .people u{display:none}.tongue button{width:52px;border-radius:26px;font-size:15px;font-weight:700}
+.tongue{align-items:center}.top{flex-direction:row}.top .logo{order:0}.gh{order:1}.top .theme{order:2}.top .tongue{order:3}.top .burger{order:4}html[lang=en] .people u{display:none}.tongue button{padding-top:2.4px;box-sizing:border-box;width:52px;border-radius:26px;font-size:15px;font-weight:700}
 .hist .in{position:relative}.fix.hist>.in,.fix.team>.in{position:fixed}
 @media (min-width:761px){.team .in{padding-bottom:128px!important}.team .in,#res .in{padding-bottom:calc(56px + 4.6*clamp(19px,1.05vw,28px))!important}#res .strip{width:min(100%,max(420px,calc((100svh - 345px - 9vw)*1.674)))!important}}
 @media (min-width:761px) and (max-height:880px){.dn{bottom:28px!important;font-size:17px!important;gap:.3em!important}.dn svg{width:1.7em!important;height:1.46em!important}.team .in{padding-bottom:98px!important;padding-top:calc(var(--band) + 10px)!important;gap:14px!important}#res .in{padding-bottom:96px!important}#res .strip{width:min(100%,max(380px,calc((100svh - 415px)*1.6)))!important}}
 @media (max-width:760px){.team .in,.hist .in{padding-bottom:150px!important}}
-html[lang=en] .works section:nth-child(1) col:nth-child(1){width:8%!important}html[lang=en] .works section:nth-child(1) col:nth-child(2){width:43%!important}html[lang=en] .works section:nth-child(1) col:nth-child(3){width:23.5%!important}html[lang=en] .works section:nth-child(1) col:nth-child(4){width:19.5%!important}html[lang=en] .works section:nth-child(1) col:nth-child(5){width:6%!important}html[lang=en] .works section:nth-child(2) col:nth-child(1){width:8%!important}html[lang=en] .works section:nth-child(2) col:nth-child(2){width:43%!important}html[lang=en] .works section:nth-child(2) col:nth-child(3){width:23.5%!important}html[lang=en] .works section:nth-child(2) col:nth-child(4){width:25.5%!important}html[lang=en] .works section:nth-child(3) col:nth-child(1){width:8%!important}html[lang=en] .works section:nth-child(3) col:nth-child(2){width:66.5%!important}html[lang=en] .works section:nth-child(3) col:nth-child(3){width:25.5%!important}html[lang=en] .fact div{grid-template-columns:14em 1fr}html[lang=en] .strip.assets li>.ack{line-height:1.45;font-size:.88em;padding-block:.7em}@media (min-width:1101px) and (max-height:730px){html[lang=en] #res .strip{width:300px!important;min-width:300px}html[lang=en] .strip.assets li>.ack{line-height:1.3;font-size:.8em}html[lang=en] .about .in{gap:5px}html[lang=en] .fact div{padding:1px 0;line-height:1.3}html[lang=en] .about .copy{line-height:1.35}}html[lang=en] .people dt{white-space:normal}html[lang=en] .copy{text-align:left;text-wrap:balance}html[lang=en] .copy span{display:inline}html[lang=en] .fact dd{text-wrap:balance}html[lang=en] .bl b{text-wrap:balance}@media (max-width:760px){.what .full{display:none}html[lang=en] .about h2{white-space:normal}html[lang=en] .about h2 br:nth-of-type(2){display:none}html[lang=en] .fact div{grid-template-columns:8.8em minmax(0,1fr)}html[lang=en] .fact dt{text-wrap:balance}.works td.none{display:none}.strip>button{display:none!important}.strip ol{flex-direction:column;overflow:visible!important;scroll-snap-type:none}.strip li{flex:none!important;width:100%}.strip.assets ol{gap:36px;align-items:stretch}.strip.years ol{gap:0}.strip.years li{padding:0 0 22px 30px}.strip.years li>.date{padding:0!important;margin:0 0 6px;position:static}.strip.years li>div{flex:none!important;min-height:0!important}.strip.years li::before{top:12px;bottom:-12px;left:8px;right:auto;width:2px;height:auto}.strip.years li::after{top:2px;left:0;width:18px;height:18px;background:radial-gradient(var(--blue) 0 3.5px,transparent 4px)}.strip.years .cam{margin-top:.8em}.works{gap:26px}.works h3{margin-bottom:.6em}.works tbody{display:grid!important;gap:10px}.works tbody tr,.works tbody tr:first-child{display:flex!important;flex-direction:column;gap:.35em;padding:16px 18px;background:#fff;border:1px solid var(--line)}.dark .works tbody tr{background:#0f2b52}.works td{padding:0;text-align:left}.works section:nth-child(1) td:nth-child(3){order:-1;color:var(--blue);font-weight:700}.works section:nth-child(1) :is(td:nth-child(1),td:nth-child(4)){display:none}.works section:nth-child(n+2) td:nth-child(1){color:var(--blue);font-weight:700}html:not([lang=en]) .hero h1 em{white-space:nowrap}}
+html[lang=en] .works section:nth-child(1) col:nth-child(1){width:8%!important}html[lang=en] .works section:nth-child(1) col:nth-child(2){width:43%!important}html[lang=en] .works section:nth-child(1) col:nth-child(3){width:23.5%!important}html[lang=en] .works section:nth-child(1) col:nth-child(4){width:19.5%!important}html[lang=en] .works section:nth-child(1) col:nth-child(5){width:6%!important}html[lang=en] .works section:nth-child(2) col:nth-child(1){width:8%!important}html[lang=en] .works section:nth-child(2) col:nth-child(2){width:43%!important}html[lang=en] .works section:nth-child(2) col:nth-child(3){width:23.5%!important}html[lang=en] .works section:nth-child(2) col:nth-child(4){width:25.5%!important}html[lang=en] .works section:nth-child(3) col:nth-child(1){width:8%!important}html[lang=en] .works section:nth-child(3) col:nth-child(2){width:66.5%!important}html[lang=en] .works section:nth-child(3) col:nth-child(3){width:25.5%!important}html[lang=en] .fact div{grid-template-columns:14em 1fr}html[lang=en] .strip.assets li>.ack{line-height:1.45;font-size:.88em;padding-block:.7em}@media (min-width:1101px) and (max-height:730px){html[lang=en] #res .strip{width:384px!important}html[lang=en] .strip.assets li>.ack{line-height:1.3;font-size:.8em}html[lang=en] .about .in{gap:5px}html[lang=en] .fact div{padding:1px 0;line-height:1.3}html[lang=en] .about .copy{line-height:1.35}}html[lang=en] .people dt{white-space:normal}html[lang=en] .copy{text-align:left;text-wrap:balance}html[lang=en] .copy span{display:inline}html[lang=en] .fact dd{text-wrap:balance}html[lang=en] .bl b{text-wrap:balance}@media (max-width:760px){.what .full{display:none}html[lang=en] .about h2{white-space:normal}html[lang=en] .about h2 br:nth-of-type(2){display:none}html[lang=en] .fact div{grid-template-columns:8.8em minmax(0,1fr)}html[lang=en] .fact dt{text-wrap:balance}.works td.none{display:none}.strip>button{display:none!important}.strip ol{flex-direction:column;overflow:visible!important;scroll-snap-type:none}.strip li{flex:none!important;width:100%}.strip.assets ol{gap:36px;align-items:stretch}.strip.years ol{gap:0}.strip.years li{padding:0 0 22px 30px}.strip.years li>.date{padding:0!important;margin:0 0 6px;position:static}.strip.years li>div{flex:none!important;min-height:0!important}.strip.years li::before{top:12px;bottom:-12px;left:8px;right:auto;width:2px;height:auto}.strip.years li::after{top:2px;left:0;width:18px;height:18px;background:radial-gradient(var(--blue) 0 3.5px,transparent 4px)}.strip.years .cam{margin-top:.8em}.works{gap:26px}.works h3{margin-bottom:.6em}.works tbody{display:grid!important;gap:10px}.works tbody tr,.works tbody tr:first-child{display:flex!important;flex-direction:column;gap:.35em;padding:16px 18px;background:#fff;border:1px solid var(--line)}.dark .works tbody tr{background:#0f2b52}.works td{padding:0;text-align:left}.works section:nth-child(1) td:nth-child(3){order:-1;color:var(--blue);font-weight:700}.works section:nth-child(1) :is(td:nth-child(1),td:nth-child(4)){display:none}.works section:nth-child(n+2) td:nth-child(1){color:var(--blue);font-weight:700}html:not([lang=en]) .hero h1 em{white-space:nowrap}}
 @media (min-width:1101px){html[lang=en] .people>div{grid-template-columns:12.5em 1fr}html[lang=en] .people dt{white-space:pre}html[lang=en] .people dd{grid-template-columns:minmax(0,20.5em) minmax(0,17em)}}
 @media (min-width:1101px) and (max-width:1500px){html[lang=en] .people dd{font-size:1.05em;grid-template-columns:19em 1fr}html[lang=en] .people dd i{font-size:.76em}}
 @media (min-width:1101px) and (max-width:1380px){html[lang=en] .people{font-size:13.5px}}
 @media (min-width:761px) and (max-height:730px){.people{line-height:1.35}#res .strip{width:min(100%,max(330px,calc((100svh - 440px)*1.6)))!important}}
-@media (min-width:761px) and (min-height:731px) and (max-height:880px){#res .strip{width:min(100%,max(380px,calc((100svh - 450px)*1.6)))!important}}</style></head><body>
+@media (min-width:761px) and (min-height:731px) and (max-height:880px){#res .strip{width:min(100%,max(380px,calc((100svh - 450px)*1.6)))!important}}
+.sc.about h2.t{font-size:clamp(17px,1.3vw,34px);margin-bottom:-.5em}@media (max-height:880px){.sc.about h2.t{margin-bottom:0}}
+/* 휴대전화: 장마다 제목 띠를 위에 고정하고 바탕색을 번갈아 두며, 내용은 위에서 아래로 놓음 */
+@media (max-width:760px){html{scroll-snap-type:none!important}
+.sc:not(.hero){min-height:0;background:var(--bg)}.sc:is(#team,#hist){background:#d9e4ef}.dark .sc:is(#team,#hist){background:#102a52}
+.sc:not(.hero)>.in{position:relative!important;inset:auto!important;min-height:0;display:flex!important;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:20px;padding:0 var(--pad) 48px!important}
+.sc:not(.hero) h2.t,.dark .sc:not(.hero) h2.t{position:sticky;top:var(--band);z-index:5;margin:0 calc(var(--pad)*-1);padding:11px var(--pad) 9px;background:#0058a6;color:#fff;font-size:21px;line-height:1.35}.dark .sc:not(.hero) h2.t{background:#1b4478}
+.sc:not(.hero) .dn{display:none}
+.fact div{grid-template-columns:1fr!important;gap:0;padding:9px 0}.fact dt{font-size:.88em}
+.logos{flex-direction:column;width:auto;gap:18px;padding:18px 20px}.logos p{height:auto;gap:24px}.logos img{width:calc(var(--k,1)*116px)}
+.people{gap:14px}.people>div{background:#fff;border:1px solid var(--line);padding:14px 18px;gap:8px}.dark .people>div{background:#0f2b52}
+.logos p{flex-direction:column;align-items:flex-start;gap:14px}
+.ack span{display:inline!important}.ack br{display:none}.strip.assets li>.ack{text-align:left;word-break:keep-all;text-wrap:pretty}
+.what p{text-align:left;text-wrap:pretty}
+.people dd>span{display:grid;grid-template-columns:auto 1fr;align-items:center;justify-items:start}html[lang=en] .people dd i{grid-area:2/1/3/3;margin:0 0 4px}html:not([lang=en]) .people dd>span{display:block}
+.strip.assets li:nth-child(2) h3{display:none}.strip.assets li:nth-child(2){margin-top:-20px}
+.scan .cv{min-width:0;height:min(580px,calc(100svh - 150px))}.top{padding:0 20px}.top .logo{padding:0}
+html[lang=en] .hero h1{font-size:min(7vw,28px);line-height:1.32}.hero .pill{margin-top:10px}@media (max-height:600px){html .hero h1{font-size:23px!important;line-height:1.3}.hero .in{padding-top:78px}}
+.scan h3{font-size:20px;line-height:1.3;min-height:42px;margin-bottom:8px;padding:0 44px;text-wrap:balance}html[lang=en] .scan h3{font-size:16px}.scan{position:relative}.scan .px{top:9px!important;right:12px!important}
+.pop:not(#scan):popover-open{justify-content:safe center;overflow-y:auto;gap:16px;padding:24px 0}.pop:not(#scan)>p{order:-1;flex-direction:column;align-items:center;font-size:16px}.pop .row{flex-direction:column;gap:14px;overflow:visible}.pop figure{flex:none}.pop:not(#scan)>button{display:none}}</style></head><body>
 <canvas id="gl" aria-hidden="true"></canvas><div id="pins" aria-hidden="true"></div>
 <header class="top"><button class="burger" aria-label="메뉴" aria-haspopup="dialog"><span></span><span></span><span></span></button><a class="gh" href="https://github.com/Korean-USAS/korean-USAS" target="_blank" rel="noopener" title="새 창"><svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
 <path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span>GitHub</span></a><div class="theme" role="group" aria-label="화면 모드"><button data-t="light" aria-label="라이트 모드" title="라이트 모드"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button><button data-t="dark" aria-label="다크 모드" title="다크 모드"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button></div><div class="theme tongue" role="group" aria-label="언어"><button data-l="ko" lang="ko">KOR</button><button data-l="en" lang="en">ENG</button></div><a class="logo" href="#top"><b>Korean USAS Semantic Tagger</b></a></header><dialog aria-label="메뉴" tabindex="-1" autofocus><button class="x" aria-label="메뉴 닫기"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
@@ -142,8 +163,10 @@ html[lang=en] .works section:nth-child(1) col:nth-child(1){width:8%!important}ht
 </section></div></div><a class="dn" href="#about"><b>연구 개요</b><svg viewBox="0 0 64 55" aria-hidden="true"><circle style="animation-delay:0.00s" cx="5" cy="5" r="3.2"/><circle style="animation-delay:0.00s" cx="59" cy="5" r="3.2"/><circle style="animation-delay:0.13s" cx="14" cy="14" r="3.2"/><circle style="animation-delay:0.13s" cx="50" cy="14" r="3.2"/><circle style="animation-delay:0.26s" cx="5" cy="23" r="3.2"/><circle style="animation-delay:0.26s" cx="23" cy="23" r="3.2"/><circle style="animation-delay:0.26s" cx="41" cy="23" r="3.2"/><circle style="animation-delay:0.26s" cx="59" cy="23" r="3.2"/><circle style="animation-delay:0.39s" cx="14" cy="32" r="3.2"/><circle style="animation-delay:0.39s" cx="32" cy="32" r="3.2"/><circle style="animation-delay:0.39s" cx="50" cy="32" r="3.2"/><circle style="animation-delay:0.52s" cx="23" cy="41" r="3.2"/><circle style="animation-delay:0.52s" cx="41" cy="41" r="3.2"/><circle class="g" style="animation-delay:0.65s" cx="32" cy="50" r="3.2"/></svg></a></div>
 </section>
 <section class="sc about" id="about"><div class="in">
+<h2 class="t">연구 개요</h2>
 <h2>혐오의 시대,<br>한국 사회 혐오 담화 분석을 위한<br>말뭉치 기반 융합 연구</h2>
-<p class="copy lines"><span>본 연구는 한국 사회의 주요 갈등 영역에서 </span><span>혐오 담화가 형성되고 확산하는 방식을 연구하기 위해, </span><span>한국형 USAS 의미 분석 시스템을 구축한 뒤 다국어 비교 연구를 수행한다. </span></p><details class="what"><summary><i aria-hidden="true">?</i>USAS<span class="full">(UCREL Semantic Analysis System)</span>란?</summary>
+<p class="copy lines"><span>본 연구는 한국 사회의 주요 갈등 영역에서 </span><span>혐오 담화가 형성되고 확산하는 방식을 연구하기 위해, </span><span>한국형 USAS 의미 분석 시스템을 구축한 뒤 다국어 비교 연구를 수행한다. </span></p><details class="what"><summary><i aria-hidden="true"><svg viewBox="0 0 24 24">
+<path d="M8.6 9.2a3.4 3.4 0 1 1 5.1 3c-1.1.6-1.7 1.2-1.7 2.4M12 18.2v.01"/></svg></i>USAS<span class="full">(UCREL Semantic Analysis System)</span>란?</summary>
 <p>영국 랭카스터대학교 <a href="https://ucrel.lancs.ac.uk/" target="_blank" rel="noopener" title="새 창">UCREL(University Centre for Computer Corpus Research on Language)</a>에서 개발한 범언어적 의미 주석 체계로, 텍스트의 단어와 다단어 표현에 의미 태그를 자동으로 주석한다. 태그 체계는 232개 하위 범주로 구성되며, 2027년 1월 기준 총 17개 언어의 의미 태거 또는 의미 어휘집이 공개되어 있다. 이 가운데 12개 언어는 파이썬 패키지 <a href="https://github.com/UCREL/pymusas" target="_blank" rel="noopener" title="새 창">PyMUSAS(Python Multilingual Ucrel Semantic Analysis System)</a>로 의미 주석을 수행할 수 있다.</p></details>
 <dl class="fact">
 <div><dt>사업명</dt><dd>글로벌인문사회융합연구지원사업</dd></div>
@@ -157,7 +180,7 @@ html[lang=en] .works section:nth-child(1) col:nth-child(1){width:8%!important}ht
 <section class="sc team" id="team"><div class="in">
 <h2 class="t">연구진</h2>
 <dl class="people">
-<div><dt>연구책임자</dt><dd><span>남길임<i>연세대학교</i></span></dd></div>
+<div><dt>연구책임자</dt><dd><span>남길임<i>연세대학교</i><a class="mail" href="mailto:nki@yonsei.ac.kr" title="nki@yonsei.ac.kr" aria-label="nki@yonsei.ac.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></svg></a></span></dd></div>
 <div><dt>국내공동연구원</dt><dd><span>안의정<i>연세대학교</i></span><span>박민준<i>연세대학교</i></span><span>박혜영<i>경북대학교</i></span><span>송현주<i>경북대학교</i></span><span>안진산<i>경북대학교</i></span><span>최<u></u>준<i>전남대학교</i></span><span>황은하<i>배재대학교</i></span></dd></div>
 <div><dt>국외공동연구원</dt><dd><span>Paul Rayson<i>랭카스터대학교</i></span><span>John Vidler<i>랭카스터대학교</i></span><span>Hansi Hettiarachchi<i>랭카스터대학교</i></span><span>Tharindu Ranasinghe<i>랭카스터대학교</i></span></dd></div>
 <div><dt>박사급연구원</dt><dd><span>정해윤<i>연세대학교</i></span></dd></div>
@@ -4646,7 +4669,7 @@ $$('.strip').forEach(s => { const o = $$('ol', s)[0], [b, n] = $$('.pre,.nex', s
 
 // ---------- 스크롤 위치를 장면 번호로 ----------
 let tops = [], vh = 1;
-function layout() { vh = innerHeight; ins.forEach((el, i) => { secs[i].classList.remove('fix'); }); ins.forEach((el, i) => secs[i].classList.toggle('fix', el.scrollHeight <= vh + 2)); tops = secs.map(s => s.offsetTop); }
+function layout() { vh = innerHeight; ins.forEach((el, i) => { secs[i].classList.remove('fix'); }); ins.forEach((el, i) => secs[i].classList.toggle('fix', el.scrollHeight <= vh + 2)); tops = secs.map((s, i) => s.offsetTop - (i && innerWidth <= 760 ? 72 : 0)); }
 function where() { const y = Y(); let i = 0; while (i < END && y >= tops[i + 1] - 1) i++; if (i === END) return END; const h = tops[i + 1] - tops[i], hold = Math.max(0, h - vh); return i + clamp((y - tops[i] - hold)/Math.min(vh, h)); }
 
 let gl; try { gl = new T.WebGLRenderer({canvas: $('#gl'), antialias: true}); } catch { document.body.classList.add('flat'); }
@@ -4668,7 +4691,7 @@ const main = curve(UK.v, KR.v, 1.35); globe.add(new T.Mesh(new T.TubeGeometry(ma
 const run3 = [0x3a7fb4, 0xe0a52e, 0x3f9d6c].map((c, k) => { const m = new T.InstancedMesh(new T.SphereGeometry(.055, 8, 6), new T.MeshBasicMaterial({color: c}), arcs.length); m.frustumCulled = false; globe.add(m); return m; }), beads = [0xe0a52e, 0x3f9d6c].flatMap((c, back) => [0, 1, 2].map(j => { const m = new T.Mesh(new T.SphereGeometry(.1, 14, 10), new T.MeshBasicMaterial({color: c})); m.userData = {u: (j + back*.5)/3, back}; globe.add(m); return m; })); // 노랑: 랭카스터에서 연세로, 초록: 연세에서 랭카스터로
 const pin = (cls, html, h) => { const el = Object.assign(document.createElement('div'), {className: cls, innerHTML: html}); el.style.height = h + 'px'; $('#pins').append(el); return el; };
 langs.forEach(l => { l.el = pin(`pin ${l.s}${l.r ? ' r' : ''}${l.h < 0 ? ' down' : ''}`, `<span>${l.n}</span>`, Math.abs(l.h)); });
-const two = [[UK, '랭카스터대학교', 1], [KR, '연세대학교', 0]].map(([l, n, r]) => ({v: l.v, h: 76, r, el: pin(`pin big${r ? ' r' : ''}`, `<span>${n}</span>`, 76)}));
+const two = [[UK, '랭카스터대학교', 1], [KR, '연세대학교', 0]].map(([l, n, r]) => ({v: l.v, h: 76, r, out: r, el: pin(`pin big${r ? ' r' : ''}`, `<span>${n}</span>`, 76)}));
 
 // ---------- 개발 과정: 랭카스터와 서울을 연결하는 선 위의 아홉 지점 ----------
 const past = new T.Mesh(new T.TubeGeometry(main, 240, .062, 10), new T.MeshBasicMaterial({color: BLUE})), full = past.geometry.index.count; globe.add(past);
@@ -4709,7 +4732,7 @@ function frame(now) {
   const s = p - DEV0 >= 0 ? Math.min(N - 1, Math.floor(p - DEV0) + ease(p - DEV0 - Math.floor(p - DEV0))) : 0; past.geometry.setDrawRange(0, dev > 0 ? Math.round(s/(N - 1)*240)*60 : 0); marks.forEach((m, j) => { const z = Math.max(.001, dev*(1 + .6*clamp(1 - Math.abs(s - j)*2))); m.m.scale.setScalar(z); m.c.scale.setScalar(z); });
   run3.forEach((m, c) => { for (let j = 0; j < m.count; j++) { arcs[j].getPoint((j*.618 + c*.31 + spin*.05*(1 + (j % 3)*.3)) % 1, O.position); O.updateMatrix(); m.setMatrixAt(j, O.matrix); } m.instanceMatrix.needsUpdate = true; }); beads.forEach(m => { const u = (m.userData.u + spin*.07) % 1; main.getPoint(m.userData.back ? 1 - u : u, m.position); m.visible = dev < .5; }); const web = clamp((p - .3)*3)*clamp((HIST + .4 - p)*3); langs.forEach(l => { l.dot.visible = l === UK || l === KR ? dev < .1 : web > .3; }); run3.forEach(m => { m.visible = web > .3; }); thin.opacity = .8*web; // 다른 언어는 연구 개요 장면부터 보임
   cam.updateMatrixWorld(); const put = [], show = 1; // 이름표: 뒤쪽이거나 겹치면 감춘다
-  const lab = (c, w0) => { Q.copy(c.v).multiplyScalar(10.05).applyMatrix4(globe.matrixWorld); const f = V.copy(c.v).transformDirection(globe.matrixWorld).dot(O.position.copy(cam.position).sub(Q).normalize()); let o = show*w0*clamp((f - .03)*8);
+  const lab = (c, w0) => { if ('out' in c) { const r = wide() ? c.out : 1 - c.out; if (r !== c.r) { c.r = r; c.el.classList.toggle('r', !!r); c.h = wide() ? 76 : 42; c.el.style.height = c.h + 'px'; } } /* 좁은 화면에서는 기관 깃발을 안쪽으로 펼침 */ Q.copy(c.v).multiplyScalar(10.05).applyMatrix4(globe.matrixWorld); const f = V.copy(c.v).transformDirection(globe.matrixWorld).dot(O.position.copy(cam.position).sub(Q).normalize()); let o = show*w0*clamp((f - .03)*8);
     if (o > .02) { V.copy(Q).project(cam); const x = (V.x*.5 + .5)*W0, y = (-V.y*.5 + .5)*H0 - c.h - (c.h < 0 ? 22 : 0), w = c.w || (c.w = c.el.offsetWidth), l = c.r ? x - w : x; if (l < 4 || l + w > W0 - 4 || y < 4 || put.some(q => l < q[0] + q[2] + 3 && q[0] < l + w + 3 && Math.abs(y - q[1]) < 23)) o = 0; else put.push([l, y, w]); } at(Q, c.el, 0, Math.min(0, -c.h), o); };
   const all = wide() ? clamp(1.6 - Math.abs(p - 1)*3) : 0, end = OUTRO ? clamp((p - END + .5)*4) : 0; two.forEach(c => lab(c, end || clamp(1 - (p - .15)*4))); langs.forEach(l => lab(l, all));
   marks.forEach((m, j) => at(Q.copy(m.v).applyMatrix4(globe.matrixWorld), m.el, -1, -112, dev*clamp(1.5 - Math.abs(p - DEV0 - j)*2.6)));
@@ -4724,9 +4747,9 @@ let saved = null; try { saved = localStorage.getItem('theme'); } catch {}
 setTheme(saved === 'dark'); modes.forEach(b => b.onclick = () => { setTheme(b.dataset.t === 'dark'); try { localStorage.setItem('theme', b.dataset.t); } catch {} });
 const EN = {"html": {
  ".hero h1": "Through semantic tag annotation,<br>we trace the <em>formation and spread of hate<\/em> in text.",
- ".about h2": "The Age of Hate<br>: Corpus-based Interdisciplinary Research on <br>Hate Speech in Korean Society",
+ ".about h2:not(.t)": "The Age of Hate<br>: Corpus-based Interdisciplinary Research on <br>Hate Speech in Korean Society",
  ".about .copy": "<span>We build a Korean USAS semantic analysis system and then conduct <\/span><span>cross-linguistic research on how hate speech forms and spreads <\/span><span>in the major areas of conflict in Korean society. <\/span>",
- ".what summary": "<i aria-hidden=\"true\">?<\/i>What is USAS<span class=\"full\"> (UCREL Semantic Analysis System)<\/span>?",
+ ".what summary": "<i aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M8.6 9.2a3.4 3.4 0 1 1 5.1 3c-1.1.6-1.7 1.2-1.7 2.4M12 18.2v.01\"/><\/svg><\/i>What is USAS<span class=\"full\"> (UCREL Semantic Analysis System)<\/span>?",
  ".what p": "USAS is a cross-linguistic semantic tag annotation framework developed at <a href=\"https://ucrel.lancs.ac.uk/\" target=\"_blank\" rel=\"noopener\" title=\"New window\">UCREL (University Centre for Computer Corpus Research on Language)<\/a>, Lancaster University, UK. It automatically assigns semantic tags to the words and multiword expressions in a text. The tagset consists of 232 subcategories, and as of January 2027 semantic taggers or semantic lexicons are publicly available for 17 languages. Twelve of these languages can be tagged with the Python package <a href=\"https://github.com/UCREL/pymusas\" target=\"_blank\" rel=\"noopener\" title=\"New window\">PyMUSAS (Python Multilingual Ucrel Semantic Analysis System)<\/a>.",
  ".ack p": "This study used the New Yonsei Corpus 4 (Sae-Yonsei Corpus 4), compiled by Professor Sang-Gyu Seo, to which the research team added USAS semantic annotation (the Yonsei USAS Corpus). We are grateful to Professor Seo for providing the corpus."},
 "text": {
@@ -4980,6 +5003,60 @@ addEventListener('resize', () => { layout(); size(); }); $$('details').forEach(d
     ctx.restore();
   }
 
+  // 휴대전화: drawScannerFrame과 같은 구성을 세로로 돌린 것. 어절과 태그는 왼쪽에서 위부터 아래로, 해석 카드는 오른쪽에 두고 광선은 아래로 이동함
+  function wrap(ctx, text, maxW) {
+    const out = [''];
+    text.split(' ').forEach(w => { const t = out.at(-1) ? out.at(-1) + ' ' + w : w; if (out.at(-1) && ctx.measureText(t).width > maxW) out.push(w); else out[out.length - 1] = t; });
+    return out;
+  }
+  function drawVertical(ctx, W, H, local, absT, C) {
+    const en = document.documentElement.lang === 'en', n = SCENE.tokens.length;
+    ctx.textAlign = 'center'; ctx.fillStyle = C.navy; ctx.font = `700 ${W < 320 ? 12.5 : 14}px ${FONT}`;
+    let lw = W - 8, lines = wrap(ctx, `“${SCENE.sentence}”`, lw); for (let k = lines.length, t; (t = wrap(ctx, `“${SCENE.sentence}”`, lw - 4)).length === k && lw > 80; lw -= 4) lines = t; /* 줄 길이를 고르게 함 */ lines.forEach((l, i) => ctx.fillText(l, W/2, 14 + i*20));
+    const top = lines.length*20 + 10, bot = H - 20, pitch = (bot - top)/n, gap = 10, link = 5, boxH = (pitch - gap - link)*.44, badgeH = (pitch - gap - link)*.56;
+    const tw = Math.round(W*.55), hw = Math.round(W*.3), hx = W - hw - 3, hubH = Math.min(96, (bot - top)/4 - 14), hubStep = (bot - top - gap)/4;
+    const ys = SCENE.tokens.map((_, i) => top + i*pitch), hubYs = SCENE.hubs.map((_, i) => top + hubStep*(i + .5)), len = bot - top - gap;
+    const scanP = clamp((local - .05)/.46), scanY = top + scanP*len, x1 = 3 + tw, ctrl = (hx - x1)*.5;
+    // 1) 태그에서 해석 카드로 이어지는 곡선과 광점
+    SCENE.tokens.forEach((tk, i) => {
+      const cy = ys[i] + boxH + link + badgeH/2, act = easeOut((scanP - (cy - top)/len)*3.4); if (act <= .01) return;
+      const hy = hubYs[tk.cat], curve = y => { ctx.beginPath(); ctx.moveTo(x1, cy); ctx.bezierCurveTo(x1 + ctrl, cy, hx - ctrl, y, hx, y); ctx.stroke(); };
+      ctx.save(); ctx.globalAlpha = act*.82; ctx.strokeStyle = tk.hi ? C.lime : C.blueLine; ctx.lineWidth = tk.hi ? 2.4 : 1.7;
+      curve(hy); if (i === 4) curve(hubYs[1]);
+      const u = (absT*.7 + i*.21) % 1, v = 1 - u;
+      ctx.fillStyle = tk.hi ? C.lime : C.blue; ctx.beginPath();
+      ctx.arc(v*v*v*x1 + 3*v*v*u*(x1 + ctrl) + 3*v*u*u*(hx - ctrl) + u*u*u*hx, (v*v*v + 3*v*v*u)*cy + (3*v*u*u + u*u*u)*hy, tk.hi ? 4.2 : 3.2, 0, Math.PI*2); ctx.fill(); ctx.restore();
+    });
+    // 2) 어절 상자와 바로 아래의 태그
+    SCENE.tokens.forEach((tk, i) => {
+      const y = ys[i], cx = 3 + tw/2, act = easeOut((scanP - (y - top + pitch*.35)/len)*3.8);
+      ctx.fillStyle = C.card; ctx.strokeStyle = act > .2 ? (tk.hi ? C.lime : C.blue) : C.line; ctx.lineWidth = act > .2 ? 2 : 1;
+      ctx.beginPath(); ctx.roundRect(3, y, tw, boxH, 6); ctx.fill(); ctx.stroke();
+      fitText(ctx, tk.w, tw - 20, 800, 14.5, 10.5, FONT); ctx.fillStyle = C.navy; ctx.fillText(tk.w, cx, y + boxH/2 + 5);
+      if (act <= .02) return;
+      ctx.save(); ctx.globalAlpha = act; const by = y + boxH + act*link;
+      ctx.strokeStyle = tk.hi ? C.lime : C.blue; ctx.lineWidth = 1.3; ctx.fillStyle = tk.hi ? C.limeSoft : C.blueSoft;
+      ctx.beginPath(); ctx.roundRect(4, by, tw - 2, badgeH, 6); ctx.fill(); ctx.stroke();
+      fitText(ctx, tk.tag, tw - 10, 800, 12, 9.5, MONO); ctx.fillStyle = tk.hi ? C.limeInk : C.blue; ctx.fillText(tk.tag, cx, by + badgeH*.42);
+      fitText(ctx, tk.en, tw - 10, 700, 11.5, 9, FONT); ctx.fillStyle = C.navy; ctx.fillText(tk.en, cx, by + badgeH*.82); ctx.restore();
+    });
+    // 3) 위에서 아래로 내려가는 스캔 광선
+    if (local > .04 && local < .54) {
+      const g = ctx.createLinearGradient(0, scanY - 36, 0, scanY); g.addColorStop(0, 'rgba(141, 194, 31, 0)'); g.addColorStop(1, 'rgba(141, 194, 31, 0.28)');
+      ctx.fillStyle = g; ctx.fillRect(0, scanY - 36, tw + 6, 36); ctx.fillStyle = C.lime; ctx.fillRect(0, scanY - 1, tw + 6, 2.5);
+    }
+    // 4) 담화 의미 해석 카드
+    SCENE.hubs.forEach((h, i) => {
+      const k = SCENE.tokens.findIndex(tk => tk.cat === i), on = easeOut((scanP - (ys[k] - top + pitch*.5)/len)*3) > .1, hi = i >= 2, y = hubYs[i] - hubH/2, cx = hx + hw/2;
+      ctx.fillStyle = on ? C.card : C.card2; ctx.strokeStyle = on ? (hi ? C.lime : C.blue) : C.line; ctx.lineWidth = on ? 2 : 1;
+      ctx.beginPath(); ctx.roundRect(hx, y, hw, hubH, 6); ctx.fill(); ctx.stroke();
+      const px = en ? (W < 320 ? 11 : 12) : 14; ctx.font = `800 ${px}px ${FONT}`; const ls = wrap(ctx, en ? h.titleEn : h.title, hw - 16), y0 = hubYs[i] - (ls.length*(px + 4) + 18)/2 + 11;
+      ctx.fillStyle = on ? C.navy : C.muted; ls.forEach((l, j) => ctx.fillText(l, cx, y0 + 20 + j*(px + 4)));
+      fitText(ctx, en ? h.roleEn : h.role, hw - 16, 800, 12, 9.5, FONT); ctx.fillStyle = on ? (hi ? C.limeInk : C.blue) : C.muted; ctx.fillText(en ? h.roleEn : h.role, cx, y0);
+    });
+    ctx.fillStyle = C.line; ctx.fillRect(2, H - 8, W - 4, 3); ctx.fillStyle = C.lime; ctx.fillRect(2, H - 8, (W - 4)*local, 3);
+  }
+
   const cv = document.querySelector('#scan canvas');
   if (!cv) return;
   const ctx = cv.getContext('2d');
@@ -5007,7 +5084,7 @@ addEventListener('resize', () => { layout(); size(); }); $$('details').forEach(d
     const dt = Math.min(0.05, (now - last) / 1000); last = now;
     if (!calm) { absT += dt; localT = (localT + dt / DUR) % 1; }
     if (W < 50) return;
-    ctx.clearRect(0, 0, W, H); drawScannerFrame(ctx, W, H, localT, absT, document.documentElement.classList.contains('dark') ? PAL.dark : PAL.light);
+    ctx.clearRect(0, 0, W, H); const pal = document.documentElement.classList.contains('dark') ? PAL.dark : PAL.light; W < 600 ? drawVertical(ctx, W, H, localT, absT, pal) : drawScannerFrame(ctx, W, H, localT, absT, pal);
   }
   box.addEventListener('toggle', e => { on = e.newState === 'open'; if (on) { if (!calm) localT = 0; last = performance.now(); requestAnimationFrame(frame); } });
 })();
