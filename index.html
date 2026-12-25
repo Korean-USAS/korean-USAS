@@ -4647,14 +4647,14 @@ const Y = () => trip0 ? trip0.y : scrollY, still = (a, b) => secs.every((s, i) =
 function travel(i, end) { i = clamp(i, 0, END); const to = end ? bottom(i) : tops[i]; const y = Y(); if (Math.abs(to - y) < 1) return; dest = i; if (calm) return scrollTo(0, to); document.documentElement.style.scrollSnapType = 'none'; const v = trip0 && (to - y)*trip0.v > 0 ? trip0.v : 0; trip0 = {from: y, y, to, t: performance.now(), v0: v, v, still: still(y, to)}; } // 넘어가는 중이면 그 속도를 이어받음
 function travelStep(now) { if (!trip0) return; const t = clamp((now - trip0.t)/TRAVEL); const D = trip0.to - trip0.from, V = trip0.v0*TRAVEL; trip0.v = (6*D*t*(1 - t) + V*(1 - t)*(1 - 3*t))/TRAVEL; trip0.y = t === 1 ? trip0.to : trip0.from + D*t*t*(3 - 2*t) + V*t*(1 - t)*(1 - t); if (!trip0.still || t === 1) scrollTo(0, trip0.y); if (t === 1) { trip0 = null; document.documentElement.style.scrollSnapType = ''; } }
 const go = i => travel(i); let snap = false;
-const jump = i => { trip0 = null; document.documentElement.style.scrollSnapType = ''; scrollTo({top: tops[i], behavior: 'instant'}); snap = true; }; // 오른쪽 막대: 중간 장을 거치지 않고 바로 감
+const jump = i => { trip0 = null; document.documentElement.style.scrollSnapType = ''; scrollTo({top: tops[i], behavior: 'instant'}); snap = true; }; // 제목, 메뉴, 오른쪽 막대: 중간 장을 거치지 않고 바로 감
 const at = () => { let i = 0; while (i < END && scrollY >= tops[i + 1] - 1) i++; return i; };
 function step(dir, px) { if (trip0) return travel(dest + dir, dir < 0); const i = at(), room = dir > 0 ? bottom(i) - scrollY : scrollY - tops[i]; if (room > 1 && bottom(i) > tops[i]) return scrollTo(0, scrollY + dir*Math.min(px, room)); travel(i + dir, dir < 0); } // 화면보다 긴 장은 끝까지 읽은 뒤 넘어감
 const menu = $('dialog'); $('.burger').onclick = () => menu.showModal(); $('dialog .x').onclick = () => menu.close();
 menu.onclick = e => { if (e.target === menu || e.target.closest('a')) menu.close(); };
 $$('.pv').forEach((b, i) => b.onclick = () => go(DEV0 + i - 1)); $$('.nx').forEach((b, i) => b.onclick = () => go(DEV0 + i + 1));
 let cur = 0, wheelT = 0, wheelD = 0, peak = 0, usedT = 0, used = false;
-$$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const i = secs.findIndex(s => '#' + s.id === a.getAttribute('href')); if (i >= 0) { e.preventDefault(); a.closest('.rail') ? jump(i) : go(i); } }));
+$$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const i = secs.findIndex(s => '#' + s.id === a.getAttribute('href')); if (i >= 0) { e.preventDefault(); a.matches('.dn') ? go(i) : jump(i); } }));
 const pop = () => $('.pop:popover-open'); // 사진 창이 열려 있으면 장을 넘기지 않음
 { const ok = $('#mail .ok'), adr = $('#mail .adr'); let t = 0; // 이메일 주소 복사
   $('#mail .cp').addEventListener('click', async () => { try { await navigator.clipboard.writeText(adr.textContent); } catch { getSelection().selectAllChildren(adr); if (!document.execCommand('copy')) return; } ok.textContent = document.documentElement.lang === 'en' ? 'Copied!' : '복사 완료!'; clearTimeout(t); t = setTimeout(() => { ok.textContent = ''; }, 1200); });
